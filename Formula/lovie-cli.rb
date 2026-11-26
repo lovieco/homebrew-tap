@@ -5,21 +5,21 @@
 class LovieCli < Formula
   desc "Run Lovie backend operations from your terminal"
   homepage "https://lovie.co"
-  version "2.2.4"
+  version "2.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.2.4/lovie_2.2.4_darwin_amd64.tar.gz"
-      sha256 "e572f74bd4cc100c36241f320308094a5c131d69eae83f8db11c929562a01e49"
+      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.3.0/lovie_2.3.0_darwin_amd64.tar.gz"
+      sha256 "c3900829b10fff0966f10a8078622676ce8f538be32dc3d8a898ff1d04c66387"
 
       define_method(:install) do
         bin.install "lovie"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.2.4/lovie_2.2.4_darwin_arm64.tar.gz"
-      sha256 "a914ce7da222d6fc529e0359d9114e7d330dc87311c34d183b9b546e3a44d373"
+      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.3.0/lovie_2.3.0_darwin_arm64.tar.gz"
+      sha256 "9029cdb75b858f3fc3da9c71e1581adbecab612a6781e21b373d8c98c6b48784"
 
       define_method(:install) do
         bin.install "lovie"
@@ -29,15 +29,15 @@ class LovieCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.2.4/lovie_2.2.4_linux_amd64.tar.gz"
-      sha256 "33f5ce0943db2b19c2f17e13a55df175a9cfb3ed33e7cb579951d5a38b1e47a1"
+      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.3.0/lovie_2.3.0_linux_amd64.tar.gz"
+      sha256 "a2ffef16f04502f38ed83170ae7664b7f1a3b7b0b704cbc6a35e587fb4f4d06c"
       define_method(:install) do
         bin.install "lovie"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.2.4/lovie_2.2.4_linux_arm64.tar.gz"
-      sha256 "3aa92b04a97aeebe045fb4a6ff155ccc1e369512ca704dc2a282678260be350d"
+      url "https://github.com/lovieco/homebrew-tap/releases/download/v2.3.0/lovie_2.3.0_linux_arm64.tar.gz"
+      sha256 "ea19080ae3bb87624abd079511439702ccf8df371d33195971f0a28517f3eb92"
       define_method(:install) do
         bin.install "lovie"
       end
